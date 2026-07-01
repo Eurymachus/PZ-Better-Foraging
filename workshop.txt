@@ -1,0 +1,25 @@
+version=1
+id=3615543131
+title=Better Foraging
+description=[h1]Better Foraging[/h1]
+description=
+description=This mod seeks to improve accessibility for foraging. (Made for my Rat Race brothers and sisters!)
+description=
+description=[hr][/hr]
+description=[h2]Features:[/h2]
+description=[list]
+description=[*]Alter the colour of the Foraging 'homing' Arrow for near targets
+description=[*]Alter the colour of the Foraging 'homing' Arrow for targets further away
+description=[*]Override the scale of the Foraging Icons for 'found' items - No more scale with Zoom (Enabled by default set to 0.8)
+description=[/list]
+description=
+description=[hr][/hr]
+description=[h2]Mod Support and Twitch[/h2]
+description=Any questions you can find me in any of the places below:
+description=
+description=[list]
+description=[*][url=https://twitch.tv/eurymachus]Twitch[/url]
+description=[*][url=https://discord.gg/eurymachus]Discord[/url]
+description=[/list]
+tags=Build 42;Interface;Misc;QoL
+visibility=public

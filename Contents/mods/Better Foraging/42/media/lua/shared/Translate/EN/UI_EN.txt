@@ -1,0 +1,13 @@
+UI_EN = {
+    UI_BF_Options_header = "Better Foraging",
+    UI_BF_Options_Arrow_header = "Foraging Homing Arrows",
+
+    UI_BF_Options_ArrowNearColor = "Near Colour",
+    UI_BF_Options_ArrowNearColor_tooltip = "Set the colour of the Foraging Arrow for objects that are near.",
+
+    UI_BF_Options_ArrowFarColor = "Far Colour",
+    UI_BF_Options_ArrowFarColor_tooltip = "Set the colour of the Foraging Arrow for objects at a distance.",
+
+    UI_BF_Options_ResetArrowColor = "Reset",
+    UI_BF_Options_ResetArrowColor_tooltip = "Reset Arrow Colour Values",
+}
